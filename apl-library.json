@@ -1,20 +1,20 @@
 {
-  "name": "astroariadne",
-  "package": "astroARIADNE",
-  "version": "1.0.0",
-  "title": "مكتبة astroariadne — مكتبة astroARIADNE للغة APL للغة APL",
-  "description": "مكتبة astroARIADNE للغة APL. كلمات عربية للغة APL تلف حزمة astroARIADNE.",
-  "entry": "astroariadne_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "astroARIADNE"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "astroariadne"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-astroariadne"
+ "name": "astroariadne",
+ "package": "astroARIADNE",
+ "version": "1.0.0",
+ "title": "مكتبة astroariadne للغة APL",
+ "description": "مكتبة astroARIADNE للغة APL. كلمات عربية للغة APL تلف حزمة astroARIADNE.",
+ "entry": "astroariadne_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "astroARIADNE"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "astroariadne"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-astroariadne"
 }
