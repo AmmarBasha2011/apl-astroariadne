@@ -3,7 +3,7 @@
  "package": "astroARIADNE",
  "version": "1.0.0",
  "title": "مكتبة astroariadne للغة APL",
- "description": "مكتبة astroARIADNE للغة APL. كلمات عربية للغة APL تلف حزمة astroARIADNE.",
+ "description": "ملاءمة التوزيع الطيفي للطاقة بأسلوب بايزي بأسماء عربية: حساب SED ورسمه.",
  "entry": "astroariadne_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
